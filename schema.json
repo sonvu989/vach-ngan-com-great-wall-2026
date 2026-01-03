@@ -1,0 +1,16 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "vach-ngan.com",
+  "alternateName": "Đồ Thờ Sơn Vũ Canh Nậu",
+  "url": "https://vach-ngan.com",
+  "logo": "https://vach-ngan.com/logo.png",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Canh Nậu",
+    "addressLocality": "Thạch Thất",
+    "addressRegion": "Hà Nội",
+    "country": "VN"
+  },
+  "description": "Chuyên Bàn thờ Gỗ Gụ Lào và Vách ngăn CNC phòng thờ."
+}
